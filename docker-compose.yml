@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+
+  app:
+
+    container_name: Fast_api
+
+    build: .
+
+    ports:
+
+      - 8000:8000

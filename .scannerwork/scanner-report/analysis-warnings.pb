@@ -1,0 +1,4 @@
+™
+The property 'sonar.login' is deprecated and will be removed in the future. Please use the 'sonar.token' property instead when passing a token.Öêš2Û
+ÑYour code is analyzed as compatible with all Python 3 versions by default. You can get a more precise analysis by setting the exact Python version in your configuration via the parameter "sonar.python.version"ÏÃ‚š2°
+¦Missing blame information for 8 files. This may lead to some features not working correctly. Please check the analysis logs and refer to <a href="https://docs.sonarsource.com/sonarqube/10.6/analyzing-source-code/scm-integration/" rel="noopener noreferrer" target="_blank">the documentation</a>.­²ƒš2

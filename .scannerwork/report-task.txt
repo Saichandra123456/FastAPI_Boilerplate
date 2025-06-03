@@ -1,0 +1,6 @@
+projectKey=fastapi_boilerplate
+serverUrl=http://localhost:9000
+serverVersion=10.6.0.92116
+dashboardUrl=http://localhost:9000/dashboard?id=fastapi_boilerplate
+ceTaskId=99c16783-0aec-4a5d-88fd-6b17ca4a9bfb
+ceTaskUrl=http://localhost:9000/api/ce/task?id=99c16783-0aec-4a5d-88fd-6b17ca4a9bfb

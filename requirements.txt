@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+PyJwt
+sqlalchemy
+psycopg2
+passlib
+bcrypt
