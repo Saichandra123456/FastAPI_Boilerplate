@@ -7,13 +7,13 @@ import logging
 import jwt
 from fastapi import Depends, FastAPI,status,HTTPException
 from sqlalchemy.orm import Session
-from db import LoginRequest, StudentCreate,TokenSchema,ChangePasswordSchema,refreshToken
+from db import LoginRequest, StudentCreate,TokenSchema,ChangePasswordSchema,RefreshToken
 from deps import JWTBearer
 from utils import create_access_token,create_refresh_token, get_hashed_password, verify_password,JWT_SECRET_KEY,JWT_REFRESH_SECRET_KEY,ALGORITHM 
 from config import engine,SessionLocal,Base,User,TokenTable
 from loggers import LogConfig
 
-dictConfig(LogConfig().dict())
+dictConfig(LogConfig().get_dict())
 logger = logging.getLogger("mycoolapp")
 app = FastAPI()
 
@@ -158,7 +158,7 @@ def logout(dependencies=Depends(JWTBearer()), db: Session = Depends(get_db)):
         raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Not authenticated") from e
     
 @app.post('/refresh-token')
-def refresh_token(refresh_token: refreshToken, db: Session = Depends(get_db)):
+def refresh_token(refresh_token: RefreshToken, db: Session = Depends(get_db)):
     try:
         payload = jwt.decode(refresh_token.refresh_token_value, JWT_REFRESH_SECRET_KEY, ALGORITHM)
         user_id = payload['sub']

@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+
+env/
+*.pyc
+*.log
+.alembic/
+alembic.ini
+alembic/env.py
+alembic/script.py.mako
+.idea/
+.vscode/
+*.db
+
+
+# SonarQube
+coverage.xml
+.sonar/
