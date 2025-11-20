@@ -6,7 +6,8 @@ from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
 from sqlalchemy import Column, Integer, String ,DateTime,Boolean
 
-SQLALCHEMY_DATABASE_URL = "postgresql://postgres:root@localhost:5432/new_fastapi"
+# SQLALCHEMY_DATABASE_URL = "postgresql://postgres:root@localhost:5432/new_fastapi"
+SQLALCHEMY_DATABASE_URL = "sqlite:///./test.db"
 # SQLALCHEMY_DATABASE_URL = "postgresql://postgres:root@host.docker.internal/new_fastapi" #database configuration for docker
 
 engine = create_engine(SQLALCHEMY_DATABASE_URL)
